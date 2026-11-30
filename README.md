@@ -318,6 +318,7 @@ Solutions to problems from leetcode.com.
 [1352](1352). Product of the Last K Numbers  
 [1353](1353). Maximum Number of Events That Can Be Attended  
 [1356](1356). Sort Integers by The Number of 1 Bits  
+[1357](1357). Apply Discount Every n Orders  
 [1358](1358). Number of Substrings Containing All Three Characters  
 [1370](1370). Increasing Decreasing String  
 [1372](1372). Longest ZigZag Path in a Binary Tree  
