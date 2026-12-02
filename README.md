@@ -672,6 +672,7 @@ Solutions to problems from leetcode.com.
 [3095](3095). Shortest Subarray With OR at Least K I  
 [3100](3100). Water Bottles II  
 [3105](3105). Longest Strictly Increasing or Strictly Decreasing Subarray  
+[3114](3114). Latest Time You Can Obtain After Replacing Characters  
 [3120](3120). Count the Number of Special Characters I  
 [3121](3121). Count the Number of Special Characters II  
 [3131](3131). Find the Integer Added to Array I  
