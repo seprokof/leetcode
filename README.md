@@ -830,6 +830,7 @@ Solutions to problems from leetcode.com.
 [3875](3875). Construct Uniform Parity Array I  
 [3876](3876). Construct Uniform Parity Array II  
 [3880](3880). Minimum Absolute Difference Between Two Values  
+[3884](3884). First Matching Character From Both Ends  
 [3903](3903). Smallest Stable Index I  
 [3904](3904). Smallest Stable Index II  
 [3908](3908). Valid Digit Number  
