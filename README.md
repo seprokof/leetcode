@@ -771,6 +771,7 @@ Solutions to problems from leetcode.com.
 [3545](3545). Minimum Deletions for At Most K Distinct Characters  
 [3546](3546). Equal Sum Grid Partition I  
 [3550](3550). Smallest Index With Digit Sum Equal to Index  
+[3561](3561). Resulting String After Adjacent Removals  
 [3567](3567). Minimum Absolute Difference in Sliding Submatrix  
 [3577](3577). Count the Number of Computer Unlocking Permutations  
 [3582](3582). Generate Tag for Video Caption  
