@@ -844,6 +844,7 @@ Solutions to problems from leetcode.com.
 [3931](3931). Check Adjacent Digit Differences  
 [3950](3950). Exactly One Consecutive Set Bits Pair  
 [3963](3963). Create Grid With Exactly One Path  
+[3983](3983). Subsequence After One Replacement  
 [4010](4010). Maximize Pair Strength Using GCD  
 [4048](4048). Count Values With Equally Spaced Occurrences I  
 [4078](4078). Three Fibonacci Sum  
