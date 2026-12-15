@@ -573,6 +573,7 @@ Solutions to problems from leetcode.com.
 [2520](2520). Count the Digits That Divide a Number  
 [2523](2523). Closest Prime Numbers in Range  
 [2529](2529). Maximum Count of Positive Integer and Negative Integer  
+[2535](2535). Difference Between Element Sum and Digit Sum of an Array  
 [2536](2536). Increment Submatrices by One  
 [2537](2537). Count the Number of Good Subarrays  
 [2540](2540). Minimum Common Value  
