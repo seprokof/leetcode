@@ -690,6 +690,7 @@ Solutions to problems from leetcode.com.
 [3152](3152). Special Array II  
 [3158](3158). Find the XOR of Numbers Which Appear Twice  
 [3160](3160). Find the Number of Distinct Colors Among the Balls  
+[3162](3162). Find the Number of Good Pairs I  
 [3168](3168). Minimum Number of Chairs in a Waiting Room  
 [3169](3169). Count Days Without Meetings  
 [3170](3170). Lexicographically Minimum String After Removing Stars  
