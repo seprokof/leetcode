@@ -443,6 +443,7 @@ Solutions to problems from leetcode.com.
 [1935](1935). Maximum Number of Words You Can Type  
 [1945](1945). Sum of Digits of String After Convert  
 [1957](1957). Delete Characters to Make Fancy String  
+[1961](1961). Check If String Is a Prefix of Array  
 [1967](1967). Number of Strings That Appear as Substrings in Word  
 [1971](1971). Find if Path Exists in Graph  
 [1974](1974). Minimum Time to Type Word Using Special Typewriter  
