@@ -610,6 +610,7 @@ Solutions to problems from leetcode.com.
 [2678](2678). Number of Senior Citizens  
 [2682](2682). Find the Losers of the Circular Game  
 [2685](2685). Count the Number of Complete Components  
+[2696](2696). Minimum String Length After Removing Substrings  
 [2697](2697). Lexicographically Smallest Palindrome  
 [2698](2698). Find the Punishment Number of an Integer  
 [2706](2706). Buy Two Chocolates  
