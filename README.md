@@ -458,6 +458,7 @@ Solutions to problems from leetcode.com.
 [2006](2006). Count Number of Pairs With Absolute Difference K  
 [2011](2011). Final Value of Variable After Performing Operations  
 [2016](2016). Maximum Difference Between Increasing Elements  
+[2022](2022). Convert 1D Array Into 2D Array  
 [2032](2032). Two Out of Three  
 [2033](2033). Minimum Operations to Make a Uni-Value Grid  
 [2042](2042). Check if Numbers Are Ascending in a Sentence  
