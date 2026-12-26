@@ -616,6 +616,7 @@ Solutions to problems from leetcode.com.
 [2697](2697). Lexicographically Smallest Palindrome  
 [2698](2698). Find the Punishment Number of an Integer  
 [2706](2706). Buy Two Chocolates  
+[2716](2716). Minimize String Length  
 [2729](2729). Check if The Number is Fascinating  
 [2744](2744). Find Maximum Number of String Pairs  
 [2747](2747). Count Zero Request Servers  
