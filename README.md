@@ -863,6 +863,7 @@ Solutions to problems from leetcode.com.
 [3963](3963). Create Grid With Exactly One Path  
 [3964](3964). Minimum Lights to Illuminate a Road  
 [3983](3983). Subsequence After One Replacement  
+[3992](3992). Rearrange String to Avoid Character Pair  
 [4010](4010). Maximize Pair Strength Using GCD  
 [4048](4048). Count Values With Equally Spaced Occurrences I  
 [4078](4078). Three Fibonacci Sum  
