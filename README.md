@@ -406,6 +406,7 @@ Solutions to problems from leetcode.com.
 [1780](1780). Check if Number is a Sum of Powers of Three  
 [1784](1784). Check if Binary String Has at Most One Segment of Ones  
 [1790](1790). Check if One String Swap Can Make Strings Equal  
+[1791](1791). Find Center of Star Graph  
 [1792](1792). Maximum Average Pass Ratio  
 [1800](1800). Maximum Ascending Subarray Sum  
 [1807](1807). Evaluate the Bracket Pairs of a String  
